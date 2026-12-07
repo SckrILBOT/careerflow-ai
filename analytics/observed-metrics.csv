@@ -1,0 +1,13 @@
+period,metric,value,qualification
+2026-12-07 01:30–11:30 MSK,hh_checks,21,unique scheduled slots
+2026-12-07 01:30–11:30 MSK,cards,2619,may repeat across checks
+2026-12-07 01:30–11:30 MSK,full_card_reads,60,may repeat
+2026-12-07 01:30–11:30 MSK,new_applications,1,confirmed
+2026-12-07 01:30–11:30 MSK,new_letters,1,confirmed
+2026-12-07 01:30–11:30 MSK,new_replies,1,existing dialogue
+2026-12-07 01:30–11:30 MSK,new_invitations,0,confirmed
+2026-12-07 01:30–11:30 MSK,telegram_operations,27,includes edits and technical message
+historical_minimum,applications,10,lower bound
+historical_minimum,letters,7,lower bound
+historical_minimum,employers,3,lower bound
+historical_minimum,next_stage_invitations,2,questionnaire or test
