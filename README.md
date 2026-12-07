@@ -190,5 +190,3 @@ OpenAI Dots · Google Sheets · Google Apps Script (JavaScript) · Telegram Bot 
 **Игорь Сёмочкин** — [GitHub](https://github.com/SckrILBOT).
 
 Роль: проектирование сценариев, настройка агента, определение границ полномочий, требований к интеграциям и качеству, проверка результатов и развитие системы с помощью ИИ.
-
-Связанный проект: [Warehouse Intake Automation](https://github.com/SckrILBOT/warehouse-intake-automation).
